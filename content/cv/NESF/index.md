@@ -2,7 +2,7 @@
 title: NES Fircroft
 description: Timesheet System
 date: 2023-03-01
-jobDate: 2023-Mar - present
+jobDate: 2023-Mar - 2026-Sept
 job: Contract Developer
 role: [code, architecture, devops]
 techs: [dotnet, csharp, Kubernetes, postgres, gitlab, github, pwsh]
@@ -15,14 +15,23 @@ NESF provides services for Contractors to define time worked and expenses incurr
 Initially, maintenance and support for existing system. Written with nodejs and couchdb, hosted on kubernetes.
 Migrated from third-party consultancy, to ownership by NESF. Including moving from gitlab to github.
 
-Created new system from scratch to support requirement for offline mobile app. Many Contractors work in dificult locations with very intermittant/unreliable connectivity. The client apps are designed to be offline first, with messages used to sync actions between backend and other participants.
+Created new system to support requirement for offline mobile app. Many Contractors work in dificult locations with very intermittant/unreliable connectivity. The client apps are designed to be offline first, with messages used to sync actions between backend and other participants.
+Created framework for new version. Messaging, queues, handlers, api's (k8s, c#, postgres, github).
+Build app features, implementing handler per user action.
+
+Frontend built with Dart/Flutter by another section of the dev team. Built for iOS, Android and Web. 
+Collaborate with message definitions to capture user behaviours. Stored and forwarded in batches to backend api.
+Messge batches also returned to front end communicating actions peformed by other actors (ie contractors, approvers, support/admin)
+Built the messaging module so front end devs only needed to consider handlers and the pattern for defining messages.
+Reworked the oauth module to handle both Azure B2C and standard OAuth.
 
 Created services for integration with payments system. This system also provided definitions of Contractors, Approvers, and contract details (such as start/end dates, rates etc).
-Significant portion of this part was in agreeing api surface, and handling throughput limits and resiliency.
+Significant portion of this part was in agreeing api surface area, and handling throughput limits and resiliency of that system.
 
 Handled several several dotnet version updates. Along with updates required for CVEs. Build and test actions. Publishing container images for each service. Helm charts and assocated parts for deploying product and dependencies to various kubernetes environments.
 Collaborated with infrastructure/operations teams on hosting/network behaviour (k8s, DNS, gateway, Ingress etc).
 Support for other developers, testers and production systems.
+Collaborate with Infrastructure group to ensure k8s, gateway, firewall etc where sufficent/appropriate for needs.
 
 dotnet 8/9/10 with aspnetcore, postgresql.
 Hosted on Azure with kubernetes. 
