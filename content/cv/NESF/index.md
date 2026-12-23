@@ -2,27 +2,27 @@
 title: NES Fircroft
 description: Timesheet System
 date: 2023-03-01
-jobDate: 2023-Mar - 2026-Sept
+jobDate: 2023-Feb - 2026-Sept
 job: Contract Developer
 role: [code, architecture, devops]
 techs: [dotnet, csharp, Kubernetes, postgres, gitlab, github, pwsh]
 projectUrl: https://nesfircroft.com
 ---
 
-Timesheets project:
 NESF provides services for Contractors to define time worked and expenses incurred with an approval process. Approved work is passed to another system for invoicing and payment.
 
 Initially, maintenance and support for existing system while an internal team was created.
-Written with c#, nodejs and couchdb, hosted on kubernetes.
+Written with c#, ioinc and couchdb/pouchdb, hosted on kubernetes.
 Migrated from third-party consultancy, to ownership by NESF. Also moved from gitlab to github.
 
-Created new system to support requirement for offline mobile app. Many Contractors work in dificult locations with very intermittant/unreliable connectivity. The client apps are designed to be offline first, with messages used to sync actions between backend and other participants.
-Created framework for new version. Messaging, queues, handlers, api's (k8s, c#, postgres, github).
+Many Contractors work in difficult locations with very intermittant/unreliable connectivity. The client apps were required to be offline first, with messages used to sync actions between backend and other participants.
+Created framework for new version following an event streaming style. Messaging, queues, handlers, api's (k8s, c#, postgres, github).
 Build app features, implementing handlers for user actions.
+Services host blocks of handlers representing the various app modules, allowing each to be deployed for the resilience and load requirements of each module.
 
 Frontend built with Dart/Flutter by another section of the dev team. Built for iOS, Android and Web. 
 Collaborate with message definitions to capture user behaviours. Stored and forwarded in batches to backend api when connectivity is available.
-Messge batches also returned to front end communicating actions peformed by other actors (ie contractors, approvers, support/admin)
+Message batches also returned to front end communicating actions performed by other actors (ie contractors, approvers, support/admin, payments system)
 Built the Dart messaging module so front end devs only needed to consider handlers and the pattern for defining messages.
 Reworked the oauth module to handle both Azure B2C and standard OAuth.
 
