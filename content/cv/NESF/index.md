@@ -29,7 +29,7 @@ Reworked the oauth module to handle both Azure B2C and standard OAuth.
 Created services for integration with payments system. This system also provided definitions of Contractors, Approvers, and contract details (such as start/end dates, rates etc).
 A significant portion of this part was in agreeing api surface area, and handling throughput limits and resiliency of that system.
 
-Handled several several dotnet version updates. Along with updates required for CVEs. Build and test actions. Publishing container images for each service. Helm charts and associated parts for deploying product and dependencies to various kubernetes environments.
+Handled several dotnet version updates. Along with updates required for CVEs. Build and test actions. Publishing container images for each service. Helm charts and associated parts for deploying product and dependencies to various kubernetes environments.
 Collaborated with infrastructure/operations teams on hosting/network behaviour (k8s, DNS, gateway, Ingress etc).
 Support for other developers, testers and production systems.
 Collaborate with Infrastructure group to ensure k8s, gateway, firewall etc where sufficent/appropriate for needs.
