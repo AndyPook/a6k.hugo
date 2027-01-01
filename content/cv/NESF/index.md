@@ -15,7 +15,7 @@ Initially, maintenance and support for existing system while an internal team wa
 Written with c#, ioinc and couchdb/pouchdb, hosted on kubernetes.
 Migrated from third-party consultancy, to ownership by NESF. Also moved from gitlab to github.
 
-Many Contractors work in difficult locations with very intermittant/unreliable connectivity. The client apps were required to be offline first, with messages used to sync actions between backend and other participants.
+Many Contractors work in difficult locations with very intermittent/unreliable connectivity. The client apps were required to be offline first, with messages used to sync actions between backend and other participants.
 Created framework for new version following an event streaming style. Messaging, queues, handlers, api's (k8s, c#, postgres, github).
 Build app features, implementing handlers for user actions.
 Services host blocks of handlers representing the various app modules, allowing each to be deployed for the resilience and load requirements of each module.
@@ -29,7 +29,7 @@ Reworked the oauth module to handle both Azure B2C and standard OAuth.
 Created services for integration with payments system. This system also provided definitions of Contractors, Approvers, and contract details (such as start/end dates, rates etc).
 A significant portion of this part was in agreeing api surface area, and handling throughput limits and resiliency of that system.
 
-Handled several several dotnet version updates. Along with updates required for CVEs. Build and test actions. Publishing container images for each service. Helm charts and assocated parts for deploying product and dependencies to various kubernetes environments.
+Handled several several dotnet version updates. Along with updates required for CVEs. Build and test actions. Publishing container images for each service. Helm charts and associated parts for deploying product and dependencies to various kubernetes environments.
 Collaborated with infrastructure/operations teams on hosting/network behaviour (k8s, DNS, gateway, Ingress etc).
 Support for other developers, testers and production systems.
 Collaborate with Infrastructure group to ensure k8s, gateway, firewall etc where sufficent/appropriate for needs.
