@@ -2,7 +2,7 @@ baseURL = "https://a6k.dev/"
 locale = "en-gb"
 title = "A6k"
 theme = "personal-web"
-copyright="© A6k"
+copyright="© A6k Ltd"
 googleAnalytics = ""
 enableEmoji=true
 enableRobotsTXT=true
@@ -49,10 +49,11 @@ pygmentsCodeFences=true
   customCSS = ""
 
 [params.social]
-  mastodon = "https://hachyderm.io/@andypook"
-  github = "https://github.com/andypook"
+  #github = "https://github.com/andypook"
   linkedin = "https://www.linkedin.com/in/andypook"
   keybase = "https://keybase.io/andypook"
+  
+  #mastodon = "https://hachyderm.io/@andypook"
   #twitter = "https://twitter.com/"
   #medium = "https://medium.com/"
   #codepen = "https://codepen.io/"
